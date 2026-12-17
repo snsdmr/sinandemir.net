@@ -189,7 +189,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P3T82SSP41');
 (function(){try{if(sessionStorage.getItem('ntfy_sent'))return;sessionStorage.setItem('ntfy_sent','1');}catch(e){}
 var r=document.referrer?(' | geldiği yer: '+document.referrer):'';
-fetch('https://ntfy.sh/sinan-ziyaret-a6efc498',{method:'POST',body:'sinandemir.net ziyaret: '+location.pathname+r,headers:{'Title':'sinandemir.net','Tags':'eyes'},keepalive:true}).catch(function(){});})();</script>
+fetch('https://ntfy.sh/sinan-ziyaret-a6efc498?title=sinandemir.net&tags=eyes',{method:'POST',mode:'no-cors',body:'sinandemir.net ziyaret: '+location.pathname+r,keepalive:true}).catch(function(){});})();</script>
 </head>
 <body>
 <header class="top">
